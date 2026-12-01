@@ -1,0 +1,12 @@
+name: pnpla3-genotyping
+channels: [conda-forge, bioconda, defaults]
+dependencies:
+  - sra-tools
+  - fastqc
+  - trimmomatic=0.38
+  - star
+  - samtools
+  - bcftools=1.9      # version used in the original analysis
+  - r-base>=4.2
+  - r-tidyverse
+  - r-patchwork

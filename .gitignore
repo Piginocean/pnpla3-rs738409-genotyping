@@ -1,0 +1,15 @@
+# Large / controlled data never goes in the repo
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.vcf
+*.vcf.gz
+data/
+output/
+logs/
+*.o
+*.e
+.Rhistory
+.RData

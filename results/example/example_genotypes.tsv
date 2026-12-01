@@ -1,0 +1,4 @@
+dataset	sample	CHROM	POS	C_reads	G_reads	T_reads	WT_reads	depth	G_pct	genotype
+EXAMPLE	sample01	chr22	43928847	38	0	2	40	40	0	CC
+EXAMPLE	sample02	chr22	43928847	22	18	0	22	40	45	CG
+EXAMPLE	sample03	chr22	43928847	0	35	0	0	35	100	GG
